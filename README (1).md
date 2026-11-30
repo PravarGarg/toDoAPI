@@ -1,6 +1,6 @@
 # Todo API
 
-A beginner-friendly REST API built with FastAPI and SQLite.
+REST API built with FastAPI and SQLite.
 
 ## Setup
 
