@@ -1,2 +1,0 @@
-# toDoAPI
-CRUD operations API 
